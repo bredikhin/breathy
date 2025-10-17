@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+  
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+@layer components {
+  .breathing-circle {
+    @apply w-64 h-64 mx-auto rounded-full flex items-center justify-center transition-all duration-300 ease-out;
+    will-change: transform, opacity;
+  }
+  
+  .breathing-circle.inhale {
+    @apply animate-breathe-in;
+  }
+  
+  .breathing-circle.exhale {
+    @apply animate-breathe-out;
+  }
+  
+  .breathing-circle.hold {
+    @apply animate-breathe-hold;
+  }
+}
+
+@layer utilities {
+  @keyframes breathe-in {
+    0% {
+      transform: scale(1);
+      opacity: 0.7;
+    }
+    100% {
+      transform: scale(1.3);
+      opacity: 1;
+    }
+  }
+  
+  @keyframes breathe-out {
+    0% {
+      transform: scale(1.3);
+      opacity: 1;
+    }
+    100% {
+      transform: scale(1);
+      opacity: 0.7;
+    }
+  }
+  
+  @keyframes breathe-hold-inhale {
+    0%, 100% {
+      transform: scale(1.3);
+      opacity: 1;
+    }
+    50% {
+      transform: scale(1.25);
+      opacity: 0.95;
+    }
+  }
+  
+  @keyframes breathe-hold-exhale {
+    0%, 100% {
+      transform: scale(1);
+      opacity: 0.7;
+    }
+    50% {
+      transform: scale(1.05);
+      opacity: 0.75;
+    }
+  }
+  
+  .animate-breathe-in {
+    animation: breathe-in 4s ease-in-out;
+  }
+  
+  .animate-breathe-out {
+    animation: breathe-out 4s ease-in-out;
+  }
+  
+  .animate-breathe-hold-inhale {
+    animation: breathe-hold-inhale 2s ease-in-out infinite;
+  }
+  
+  .animate-breathe-hold-exhale {
+    animation: breathe-hold-exhale 2s ease-in-out infinite;
+  }
+  
+  .goal-card {
+    @apply p-6 rounded-xl border-2 border-transparent hover:border-current transition-all duration-200 cursor-pointer;
+  }
+  
+  .pattern-card {
+    @apply p-4 rounded-lg border border-gray-200 hover:border-current hover:shadow-md transition-all duration-200 cursor-pointer;
+  }
+}

@@ -2,10 +2,19 @@
 
 A modern web application that generates personalized breathing patterns based on user-selected goals. The app provides real-time visual guidance for executing breathing exercises, with a Python backend delivering scientifically-informed breathing protocols tailored to specific physiological and mental states.
 
+**🎓 Perfect for Python Learning!** This repository is designed as a hands-on learning starter for Python web development. Complete the exercises to learn modern Python, FastAPI, databases, testing, authentication, and deployment.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![React 18](https://img.shields.io/badge/React-18-blue.svg)](https://reactjs.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.119+-green.svg)](https://fastapi.tiangolo.com/)
+[![Learning Starter](https://img.shields.io/badge/Learning-Starter-orange.svg)](EXERCISES.md)
+
+## 🎓 Learning Resources
+
+- **[📚 EXERCISES.md](EXERCISES.md)** - 10 hands-on Python exercises to learn web development
+- **[📖 LEARNING_GUIDE.md](LEARNING_GUIDE.md)** - Complete learning path and project overview
+- **[🔗 RESOURCES.md](RESOURCES.md)** - Curated Python learning resources and documentation
 
 ## 🌟 Features
 
@@ -223,6 +232,20 @@ Each goal has a custom color palette defined in Tailwind config:
 - Relaxation: Blue/teal tones
 - Sleep: Purple/indigo tones
 - Balance: Neutral/earth tones
+
+## 🎓 Learning Path
+
+### For Python Beginners
+1. **Start with [LEARNING_GUIDE.md](LEARNING_GUIDE.md)** - Understand the project and learning objectives
+2. **Follow [EXERCISES.md](EXERCISES.md)** - Complete exercises 1-3 for foundation skills
+3. **Use [RESOURCES.md](RESOURCES.md)** - Reference Python learning materials
+4. **Build your skills** - Progress through exercises 4-10 for advanced concepts
+
+### For Experienced Developers
+- **Jump to specific exercises** that interest you
+- **Extend the application** with your own features
+- **Contribute improvements** to the learning materials
+- **Help other learners** in the community
 
 ## 🤝 Contributing
 
